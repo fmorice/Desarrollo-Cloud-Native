@@ -1,0 +1,12 @@
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/service/impl/InscripcionServiceImpl.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/entity/Inscripcion.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/service/CursoService.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/entity/Curso.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/repository/CursoRepository.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/SistemaInscripcionApplication.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/service/impl/CursoServiceImpl.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/security/SecurityConfig.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/controller/InscripcionController.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/service/InscripcionService.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/controller/CursoController.java
+/Users/florenciamorice/Duoc/2026/Desarrollo Cloud Native/sistema-inscripcion/src/main/java/com/inscripcion/repository/InscripcionRepository.java

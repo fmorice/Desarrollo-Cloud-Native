@@ -1,0 +1,13 @@
+com/inscripcion/service/impl/CursoServiceImpl.class
+com/inscripcion/service/impl/InscripcionServiceImpl.class
+com/inscripcion/SistemaInscripcionApplication.class
+com/inscripcion/controller/CursoController.class
+com/inscripcion/security/SecurityConfig.class
+com/inscripcion/entity/Curso.class
+com/inscripcion/controller/InscripcionController$InscripcionRequest.class
+com/inscripcion/entity/Inscripcion.class
+com/inscripcion/controller/InscripcionController.class
+com/inscripcion/repository/InscripcionRepository.class
+com/inscripcion/repository/CursoRepository.class
+com/inscripcion/service/InscripcionService.class
+com/inscripcion/service/CursoService.class
